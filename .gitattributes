@@ -3,3 +3,4 @@
 .gitattributes !filter !diff
 .gitignore !filter !diff
 destravar.sh !filter !diff
+destravar.sh text eol=lf
