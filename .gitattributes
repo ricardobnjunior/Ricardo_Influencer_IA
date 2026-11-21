@@ -1,0 +1,4 @@
+# Tudo é criptografado com git-crypt, exceto estes arquivos de controle
+* filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
+.gitignore !filter !diff

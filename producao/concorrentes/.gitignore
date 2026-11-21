@@ -1,0 +1,5 @@
+# credencial da sua sessão do Instagram — NUNCA commitar
+cookies.txt
+*cookies*.txt
+# áudios temporários (o script já apaga; garantia extra)
+_tmp/

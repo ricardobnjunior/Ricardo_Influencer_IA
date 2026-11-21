@@ -1,0 +1,14 @@
+# midia e binarios (originais ficam fora do repositório)
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.pdf
+*.jpg
+*.png
+# dados brutos da ferramenta de transcricao (redundantes com os .md)
+*.json
+*.log.txt
+!.claude/settings.json
