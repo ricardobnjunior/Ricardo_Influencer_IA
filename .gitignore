@@ -12,3 +12,23 @@
 *.json
 *.log.txt
 !.claude/settings.json
+# carrossel: marca e texto-fonte dos slides precisam ir para o git (os PNGs são regeráveis com render.py)
+!.claude/skills/carrossel/marca/marca.json
+!.claude/skills/carrossel/marca/avatar.jpg
+!producao/posts/**/slides.json
+# fotos reais do Ricardo para os carrosséis (Fase 2) e fontes locais
+!identidade/fotos/**
+# /video (2026-11-28): config e decisões vão para o git; mídia e cache não
+!video/config/padrao.json
+!video/testes/exemplos/**/*.json
+!video/testes/exemplos/**/saida/folha.png
+!video/testes/exemplos/**/saida/capa.jpg
+!producao/posts/**/*-video/edl.json
+!producao/posts/**/*-video/roteiro.json
+!producao/posts/**/*-video/render.json
+!producao/posts/**/*-video/qc.json
+**/_cache/
+**/_tmp/
+__pycache__/
+.pytest_cache/
+*.pyc
