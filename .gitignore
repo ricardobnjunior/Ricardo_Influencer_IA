@@ -21,11 +21,13 @@
 # /video (2026-11-28): config e decisões vão para o git; mídia e cache não
 !video/config/padrao.json
 !video/config/visual.json
+!video/config/icones.json
 !producao/posts/**/*-video/config.json
 !video/testes/exemplos/**/*.json
 !video/testes/exemplos/**/saida/folha.png
 !video/testes/exemplos/**/saida/capa.jpg
 !producao/posts/**/*-video/edl.json
+!producao/posts/**/*-video/edl-*.json
 !producao/posts/**/*-video/roteiro.json
 !producao/posts/**/*-video/render.json
 !producao/posts/**/*-video/qc.json
