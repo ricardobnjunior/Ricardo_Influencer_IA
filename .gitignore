@@ -20,6 +20,8 @@
 !identidade/fotos/**
 # /video (2026-11-28): config e decisões vão para o git; mídia e cache não
 !video/config/padrao.json
+!video/config/visual.json
+!producao/posts/**/*-video/config.json
 !video/testes/exemplos/**/*.json
 !video/testes/exemplos/**/saida/folha.png
 !video/testes/exemplos/**/saida/capa.jpg
@@ -32,3 +34,10 @@
 __pycache__/
 .pytest_cache/
 *.pyc
+# pasta dec: nunca vai para o repositório (nada dela pode ficar online)
+/dec/
+# macOS
+.DS_Store
+# cookies exportados do navegador e venvs locais (nunca no repositório)
+*cookies*.txt
+.venv*/
