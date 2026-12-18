@@ -43,3 +43,7 @@ __pycache__/
 # cookies exportados do navegador e venvs locais (nunca no repositório)
 *cookies*.txt
 .venv*/
+# binários de terceiros da skill legendas-dinamicas (instalar pelo COMO-INSTALAR.txt) e assinatura facial (regenerável)
+.claude/skills/legendas-dinamicas/assets/esrgan/
+.claude/skills/legendas-dinamicas/assets/*.onnx
+*.npy
